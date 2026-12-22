@@ -1,0 +1,16 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "duration": 36.0,
+  "lines": [
+    { "id": "line_00", "start": 0.0, "text": "I asked code to build a jungle cabin, and this is what I got. Then I added eight upgrades." },
+    { "id": "line_01", "start": 5.8, "text": "Displacement mapping carved cracks into the cliffs." },
+    { "id": "line_02", "start": 8.5, "text": "Fractal trees grew real branching trunks." },
+    { "id": "line_03", "start": 11.6, "text": "Alpha masking cut out every leaf, fern, and vine." },
+    { "id": "line_04", "start": 15.2, "text": "Procedural textures added wood grain and moss." },
+    { "id": "line_05", "start": 19.0, "text": "Soft shadows cast the railing across the steps." },
+    { "id": "line_06", "start": 22.0, "text": "Ambient occlusion darkened the corners under the porch." },
+    { "id": "line_07", "start": 25.9, "text": "Planar reflection turned the pool into a mirror." },
+    { "id": "line_08", "start": 29.2, "text": "And a flow map brought the water to life." },
+    { "id": "line_09", "start": 32.2, "text": "Same jungle. Eight upgrades. All from code." }
+  ]
+}

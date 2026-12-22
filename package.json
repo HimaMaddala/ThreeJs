@@ -1,0 +1,19 @@
+{
+  "name": "jungle-11-steps",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "46-second vertical 9:16 procedural 3D shader-progression showcase of a jungle cabin with 3 waterfalls and a wooden footbridge",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "capture": "node capture.js",
+    "render": "node render.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1",
+    "three": "^0.188.0",
+    "vite": "^8.4.5"
+  }
+}

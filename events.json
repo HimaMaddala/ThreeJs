@@ -1,0 +1,19 @@
+{
+  "title": "Jungle Cabin — 8-Step Procedural Shader Progression",
+  "duration": 36.0,
+  "fps": 30,
+  "totalFrames": 1080,
+  "wipeDuration": 0.7,
+  "wipeAngleDegCW": 18,
+  "wipes": [
+    { "index": 1, "start": 5.8, "end": 6.5, "from": 0, "to": 1, "label": "Displacement Mapping" },
+    { "index": 2, "start": 8.5, "end": 9.2, "from": 1, "to": 2, "label": "Fractal Trees" },
+    { "index": 3, "start": 11.6, "end": 12.3, "from": 2, "to": 3, "label": "Alpha Masking" },
+    { "index": 4, "start": 15.2, "end": 15.9, "from": 3, "to": 4, "label": "Procedural Textures" },
+    { "index": 5, "start": 19.0, "end": 19.7, "from": 4, "to": 5, "label": "Soft Shadows / PCSS" },
+    { "index": 6, "start": 22.0, "end": 22.7, "from": 5, "to": 6, "label": "Ambient Occlusion / GTAO" },
+    { "index": 7, "start": 25.9, "end": 26.6, "from": 6, "to": 7, "label": "Planar Reflection" },
+    { "index": 8, "start": 29.2, "end": 29.9, "from": 7, "to": 8, "label": "Flow Map" }
+  ],
+  "wipeTimestamps": [5.8, 8.5, 11.6, 15.2, 19.0, 22.0, 25.9, 29.2]
+}

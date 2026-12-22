@@ -1,0 +1,19 @@
+# Dependencies & build output
+node_modules/
+dist/
+__pycache__/
+
+# Rendered frame chunks & video exports (large binary artifacts)
+frames*/
+*.mp4
+*.zip
+
+# Cached intermediate VO clips (keep audio/final_mix.wav tracked for Colab muxing!)
+audio/vo/
+
+# Secrets & environment
+.env
+.env.*
+
+# Explicitly ensure final mixed audio stays tracked
+!audio/final_mix.wav
